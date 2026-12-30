@@ -506,3 +506,41 @@ nav {
 ::-webkit-scrollbar-thumb:hover {
   background: #00c4ff;
 }
+
+
+.project-image-link {
+  display: block;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.pictureOfProject {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.project-image-link:hover .pictureOfProject {
+  transform: scale(1.04);
+}
+
+.project-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.project-links a {
+  color: white;
+  text-decoration: none;
+  border: 1px solid white;
+  padding: 9px 14px;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.project-links a:hover {
+  background: white;
+  color: black;
+}

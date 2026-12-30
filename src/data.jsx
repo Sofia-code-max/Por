@@ -19,8 +19,9 @@ export const data = [
 
     image: weatherImage , 
 
+    url: "https://temperture-two.vercel.app",
 
-
+    github: "https://github.com/Sofia-code-max/temperture.git",
   },
 
   {
@@ -34,6 +35,10 @@ export const data = [
     description: 'Christmas countdown witch contains music.It is based on HTML, CSS, JS and Animation.',
 
     image: SantaImage ,
+
+     url: "https://chistmas-countdown.vercel.app",
+    
+    github: "https://github.com/Sofia-code-max/Chistmas-countdown.git",
 
   },
 
@@ -51,29 +56,16 @@ export const data = [
 
     image: LawImage , 
 
-  },
+     url: "https://law-firm-delta-henna.vercel.app",
+    
+    github: "https://github.com/Sofia-code-max/Law.git",
 
+  },
 
 
   {
 
     id: 4,
-
-    name: "Store",
-
-    searchTerm: ["JavaScript" , "HTML"],
-
-    description: 'Website for promoting a new store that has just opened. It is based on HTML, CSS and JS.',
-
-    image: StoreImage ,
-
-  },
-
-
-
-  {
-
-    id: 5,
 
     name: "Movie watching website",
 
@@ -82,11 +74,15 @@ export const data = [
     description: 'Movie watching website. It is based on HTML, CSS and JS.',
 
     image: TvImage , 
+
+     url: "https://moviess-silk-zeta.vercel.app",
+    
+    github: "https://github.com/Sofia-code-max/movies.git",
   },
 
     {
 
-    id: 6,
+    id: 5,
 
     name: "Notes",
 
@@ -96,7 +92,9 @@ export const data = [
 
     image: NoteImage, 
 
-
+    url: "https://note-two-tau.vercel.app",
+    
+    github: "https://github.com/Sofia-code-max/Note.git",
 
   }
 

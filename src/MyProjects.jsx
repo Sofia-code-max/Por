@@ -1,37 +1,87 @@
 import React from 'react';
-import Buttons from "./Buttons"; // 1. Imported the Buttons component
+import Buttons from "./Buttons";
 
-function MyProjects({ projectsForView, filteredProjects }) { // 2. Added filteredProjects prop here
+function MyProjects({ projectsForView, filteredProjects }) {
   return (
     <div className="portfolio-page-wrapper">
-      
-      {/* 1. This displays your title banner at the top */}
+
       <div className="o">
         <h1>My Projects</h1>
       </div>
 
-      {/* 3. Placed the buttons right here under the title banner */}
       <Buttons filteredProjects={filteredProjects} />
 
-      {/* 2. This creates the dynamic horizontal row layout for your cards */}
       <div className="projects-container">
+
         {projectsForView?.map((element) => {
-          const { id, name, description, image } = element;
+
+          const {
+            id,
+            name,
+            description,
+            image,
+            url,
+            github
+          } = element;
+
           return (
             <div key={id} className="project-card">
-              <img src={image} alt={name} className="pictureOfProject" />
+
+              {/* Clickable project image */}
+              <a
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-image-link"
+              >
+                <img
+                  src={image}
+                  alt={name}
+                  className="pictureOfProject"
+                />
+              </a>
+
               <h3>{name}</h3>
+
               <p>{description}</p>
+
+              {/* Project buttons */}
+              <div className="project-links">
+
+                {url && (
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                )}
+
+                {github && (
+                  <a
+                    href={github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source Code ↗
+                  </a>
+                )}
+
+              </div>
+
             </div>
           );
         })}
-      </div>
 
+      </div>
     </div>
   );
 }
 
 export default MyProjects;
+
+
 
 
 
