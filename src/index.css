@@ -1,0 +1,508 @@
+.header {
+  display: flex;
+  flex-direction: row;      
+  align-items: center;      
+  padding: 60px 40px;       
+  background: transparent;
+  gap: 50px;               
+}
+
+.intro-text {
+  color: #ffffff;           
+  font-size: 2.2rem;        
+  line-height: 1.5;         
+  text-align: left;         
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-weight: 300;        
+}
+
+@media (max-width: 900px) {
+  .header {
+    flex-direction: column; 
+    text-align: center;
+    gap: 30px;
+  }
+  .intro-text {
+    text-align: center;     
+    font-size: 1.6rem;
+  }
+}
+
+
+body {
+  margin: 0;
+  font:normal 75% Arial, Helvetica, sans-serif;
+  background-repeat: no-repeat;
+  background-color: black;
+ 
+}
+
+.me{
+  color: white;
+}
+
+nav{
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+    
+}
+
+.itm{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    padding: 20px;
+}
+
+.about-me{
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    margin-top: 90px;
+    font-size: 30px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.pictureOfProject{
+    width: 350px;
+}
+
+.pictureOfProject:hover{
+    transform: scale(1.1);
+    border: solid 3px white;
+}
+
+.projects-container {
+  display: flex;
+  flex-direction: row;  
+  flex-wrap: wrap;      
+  gap: 24px;            
+  padding: 20px;
+}
+
+.project-card {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  color: #fff;
+}
+
+.portfolio-page-wrapper {
+  background-color: #000; 
+  min-height: 100vh;
+  width: 100%;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0 30px 0;
+  padding: 0 20px;
+  position: relative; 
+  z-index: 10; 
+}
+
+.item {
+  background-color: #2a2a2a; 
+  color: #ffffff; 
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 10px 22px; 
+  border: 1px solid #444444;
+  border-radius: 8px; 
+  cursor: pointer; 
+  transition: all 0.3s ease; 
+}
+
+
+.item:hover {
+  background-color: #ffffff; 
+  color: #000000; 
+  border-color: #ffffff; 
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+}
+
+.item:active {
+  transform: translateY(0); 
+}
+
+
+.my-experience-section {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  box-sizing: border-box;
+}
+
+.my-experience-section h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 15px;
+  text-align: center;
+  width: 100%;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+.experience-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 30px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.learning-card:hover {
+  border-color: rgba(0, 196, 255, 0.2);
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.card-header h3 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.status-badge {
+  align-self: flex-start;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.status-badge.upcoming {
+  background-color: rgba(0, 196, 255, 0.1);
+  color: #00c4ff;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tag {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.learning-tag {
+  background: rgba(0, 196, 255, 0.04);
+  border: 1px solid rgba(0, 196, 255, 0.15);
+}
+
+.card-description {
+  color: #b3b3b3;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.experience-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.experience-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  font-size: 0.9rem;
+  color: #cccccc;
+}
+
+.experience-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 1.2rem;
+  top: -2px;
+}
+
+.learning-card .experience-list li::before {
+  color: #00c4ff;
+}
+
+.experience-list strong {
+  color: #ffffff;
+}
+
+.o{
+  
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 15px;
+  text-align: center; /* 👈 This centers the text */
+  width: 100%;  
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+}
+
+.contact-container {
+  background-color: #0b0b0b;
+  color: #ffffff;
+  padding: 60px 20px;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-content {
+  display: flex;
+  max-width: 1000px;
+  margin: 0 auto;
+  gap: 50px;
+}
+
+.contact-form {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 20px;
+}
+
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  background-color: #161616;
+  border: 1px solid #333333;
+  color: #ffffff;
+  font-size: 1rem;
+  border-radius: 4px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #ffffff;
+}
+
+.submit{
+    display: flex;
+    justify-content: center;
+    margin-left: 568px;
+    margin-bottom: 15px;
+    background-color:black ;
+    color:white ;
+    border: solid 2px white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    flex: 1;
+    padding: 9px;
+    width: 140px;  
+}
+
+.submit:hover{
+  background-color: #fff;
+  color: black;
+}
+
+.my-contacts {
+  flex: 1;
+  background-color: #161616;
+  padding: 30px;
+  border-radius: 4px;
+  height: fit-content;
+  border-left: 4px solid #ffffff;
+}
+
+.my-contacts h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.information {
+  margin: 15px 0;
+  font-size: 1rem;
+  color: #b3b3b3;
+  line-height: 1.6;
+}
+
+.information a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.information a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments for phones */
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+  }
+  .input-group {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .btn {
+    width: 100%;
+  }
+}
+
+
+/* Typewriter Keyframes */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blinkCaret {
+  from, to { border-color: transparent; }
+  50% { border-color: #00c4ff; } /* Matches your cyan accent */
+}
+
+.intro-text {
+  color: #ffffff;
+  font-size: 2.2rem;
+  line-height: 1.5;
+  text-align: left;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-weight: 300;
+  
+  /* Typewriter properties */
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid transparent; /* Starts and ends invisible */
+  max-width: fit-content;
+  animation: 
+    typing 2.5s steps(35, end) forwards,
+    blinkCaret 0.75s step-end 4 forwards; /* Blinks 4 times (3s total), then stays hidden */
+}
+
+/* Allow text to wrap normally on smaller mobile screens */
+@media (max-width: 900px) {
+  .intro-text {
+    white-space: normal;
+    border-right: none;
+    animation: fadeSlideUp 0.8s ease-out forwards;
+    text-align: center;
+    font-size: 1.6rem;
+  }
+}
+
+
+/* Add this to your body or a top hero wrapper */
+body {
+  background-color: #000000;
+  background-image: radial-gradient(
+    circle at 50% 0%, 
+    rgba(0, 196, 255, 0.12) 0%, 
+    rgba(0, 0, 0, 0) 55%
+  );
+  background-attachment: fixed;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 30px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.gradient-text {
+  background: linear-gradient(90deg, #ffffff 0%, #00c4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+/* Custom highlight color when visitors select text */
+::selection {
+  background-color: #00c4ff;
+  color: #000000;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00c4ff;
+}
